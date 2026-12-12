@@ -1,0 +1,35 @@
+name: Atualizar Precos LudoRadar BR
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: pip install requests beautifulsoup4
+
+      - name: Rodar verificador de precos e estoque
+        run: python scraper.py
+
+      - name: Publicar precos.json atualizado
+        run: |
+          git config user.name "LudoRadar Bot"
+          git config user.email "bot@ludoradar.local"
+          git add precos.json
+          git diff --staged --quiet || git commit -m "Atualizacao automatica de precos ($(date -u +'%d/%m/%Y %H:%M UTC'))"
+          git push
