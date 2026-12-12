@@ -1,30 +1,30 @@
 {
-  "updatedAt": "12/12/2026 00:52 (12.12)",
+  "updatedAt": "12/12/2026 01:51 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
       "currentPricePix": 141.9,
       "currentPriceCard": 152.58,
-      "stockStatus": "in_stock",
-      "stockLabel": "Em estoque (confirmado)",
-      "storeName": "Fácil Shopping",
+      "stockStatus": "out_of_stock",
+      "stockLabel": "Esgotado nas lojas monitoradas",
+      "storeName": "Fácil Shopping (Esgotado)",
       "storeUrl": "https://www.facilshopping.com.br/produtos/a-tripulacao-missao-no-mar-profundo-devir-g8osy/"
     },
     {
       "id": "heat-pedal-to-the-metal",
-      "currentPricePix": 517.75,
-      "currentPriceCard": 545.0,
+      "currentPricePix": 57.99,
+      "currentPriceCard": 579.9,
       "stockStatus": "in_stock",
-      "stockLabel": "Em estoque (ML Asmodee — testar cupom 12.12)",
-      "storeName": "Mercado Livre (Asmodee Oficial)",
-      "storeUrl": "https://www.mercadolivre.com.br/loja/asmodee?category_id=MLB6883&item_id=MLB4290189092&recos_listing=true&client=recoview-selleritems&official_store_id=308162"
+      "stockLabel": "Em estoque (verificado online)",
+      "storeName": "Bravo Jogos",
+      "storeUrl": "https://bravojogos.com.br/jogos-de-tabuleiro-e-cardgames/jogo-heat-pedal-to-the-metal-p"
     },
     {
       "id": "clank-catacombs",
-      "currentPricePix": 557.99,
+      "currentPricePix": 179.99,
       "currentPriceCard": 599.99,
       "stockStatus": "in_stock",
-      "stockLabel": "Disponibilidade imediata",
+      "stockLabel": "Em estoque (verificado online)",
       "storeName": "Cangaia Jogos",
       "storeUrl": "https://www.cangaiajogos.com.br/clank-catacombs"
     },
@@ -33,7 +33,7 @@
       "currentPricePix": 203.67,
       "currentPriceCard": 219.0,
       "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado no BR",
+      "stockLabel": "Esgotado nas lojas monitoradas",
       "storeName": "Caixinha Boardgames (Esgotado)",
       "storeUrl": "https://www.caixinhaboardgames.com.br/produtos/ra-de-reiner-knizia/"
     },
@@ -42,7 +42,7 @@
       "currentPricePix": 449.1,
       "currentPriceCard": 499.0,
       "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado (Asmodee/lojas)",
+      "stockLabel": "Esgotado nas lojas monitoradas",
       "storeName": "Asmodee Brasil (Esgotado)",
       "storeUrl": "https://www.asmodee.com.br/o-senhor-dos-aneis-sina-da-sociedade-pandemic-system/produto/PAN721"
     },
@@ -51,7 +51,7 @@
       "currentPricePix": 742.14,
       "currentPriceCard": 798.0,
       "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado em lojas",
+      "stockLabel": "Esgotado nas lojas monitoradas",
       "storeName": "Playeasy (Esgotado)",
       "storeUrl": "https://www.playeasy.com.br/seti"
     },
@@ -60,7 +60,7 @@
       "currentPricePix": 699.9,
       "currentPriceCard": 699.9,
       "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado em lojas",
+      "stockLabel": "Esgotado nas lojas monitoradas",
       "storeName": "Grok Games (Esgotado)",
       "storeUrl": "https://loja.grokgames.com.br/wingspan"
     },
