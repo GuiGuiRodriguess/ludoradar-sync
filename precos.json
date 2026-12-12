@@ -1,18 +1,18 @@
 {
-  "updatedAt": "12/12/2026 01:51 (Nuvem)",
+  "updatedAt": "12/12/2026 02:02 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
-      "currentPricePix": 141.9,
-      "currentPriceCard": 152.58,
-      "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado nas lojas monitoradas",
-      "storeName": "Fácil Shopping (Esgotado)",
-      "storeUrl": "https://www.facilshopping.com.br/produtos/a-tripulacao-missao-no-mar-profundo-devir-g8osy/"
+      "currentPricePix": 119.0,
+      "currentPriceCard": 119.0,
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (verificado online)",
+      "storeName": "Caixinha Boardgames",
+      "storeUrl": "https://www.caixinhaboardgames.com.br/produtos/a-tripulacao-missao-no-mar-profundo/"
     },
     {
       "id": "heat-pedal-to-the-metal",
-      "currentPricePix": 57.99,
+      "currentPricePix": 539.31,
       "currentPriceCard": 579.9,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
@@ -21,7 +21,7 @@
     },
     {
       "id": "clank-catacombs",
-      "currentPricePix": 179.99,
+      "currentPricePix": 599.99,
       "currentPriceCard": 599.99,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
@@ -30,11 +30,11 @@
     },
     {
       "id": "ra-precisamente",
-      "currentPricePix": 203.67,
-      "currentPriceCard": 219.0,
-      "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado nas lojas monitoradas",
-      "storeName": "Caixinha Boardgames (Esgotado)",
+      "currentPricePix": 199.9,
+      "currentPriceCard": 199.9,
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (verificado online)",
+      "storeName": "Caixinha Boardgames",
       "storeUrl": "https://www.caixinhaboardgames.com.br/produtos/ra-de-reiner-knizia/"
     },
     {
@@ -48,12 +48,12 @@
     },
     {
       "id": "seti-devir",
-      "currentPricePix": 742.14,
-      "currentPriceCard": 798.0,
-      "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado nas lojas monitoradas",
-      "storeName": "Playeasy (Esgotado)",
-      "storeUrl": "https://www.playeasy.com.br/seti"
+      "currentPricePix": 539.0,
+      "currentPriceCard": 539.0,
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (verificado online)",
+      "storeName": "Caixinha Boardgames",
+      "storeUrl": "https://www.caixinhaboardgames.com.br/produtos/seti-busca-por-inteligencia-extraterrestre/"
     },
     {
       "id": "wingspan-grok",
