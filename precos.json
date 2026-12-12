@@ -1,5 +1,5 @@
 {
-  "updatedAt": "12/12/2026 11:55 (Nuvem)",
+  "updatedAt": "12/12/2026 13:55 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
@@ -23,9 +23,9 @@
       "id": "clank-catacombs",
       "currentPricePix": 599.99,
       "currentPriceCard": 599.99,
-      "stockStatus": "in_stock",
-      "stockLabel": "Em estoque (verificado online)",
-      "storeName": "Cangaia Jogos",
+      "stockStatus": "out_of_stock",
+      "stockLabel": "Esgotado nas lojas monitoradas",
+      "storeName": "Cangaia Jogos (Esgotado)",
       "storeUrl": "https://www.cangaiajogos.com.br/clank-catacombs"
     },
     {
