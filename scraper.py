@@ -128,7 +128,7 @@ def main():
         for st in target["stores"]:
             res = check_store(st["url"])
             if res and res["in_stock"]:
-                if best_in_stock is None or res["pix"] < best_in_stock["pix"]:
+                if best_in_stock is None or res["pix"] < best_in_stock["currentPricePix"]:
                     best_in_stock = {
                         "id": gid,
                         "currentPricePix": round(res["pix"], 2),
