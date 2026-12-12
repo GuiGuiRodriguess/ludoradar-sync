@@ -1,0 +1,109 @@
+{
+  "updatedAt": "12/12/2026 00:52 (12.12)",
+  "games": [
+    {
+      "id": "a-tripulacao-mar-profundo",
+      "currentPricePix": 141.9,
+      "currentPriceCard": 152.58,
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (confirmado)",
+      "storeName": "Fácil Shopping",
+      "storeUrl": "https://www.facilshopping.com.br/produtos/a-tripulacao-missao-no-mar-profundo-devir-g8osy/"
+    },
+    {
+      "id": "heat-pedal-to-the-metal",
+      "currentPricePix": 517.75,
+      "currentPriceCard": 545.0,
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (ML Asmodee — testar cupom 12.12)",
+      "storeName": "Mercado Livre (Asmodee Oficial)",
+      "storeUrl": "https://www.mercadolivre.com.br/loja/asmodee?category_id=MLB6883&item_id=MLB4290189092&recos_listing=true&client=recoview-selleritems&official_store_id=308162"
+    },
+    {
+      "id": "clank-catacombs",
+      "currentPricePix": 557.99,
+      "currentPriceCard": 599.99,
+      "stockStatus": "in_stock",
+      "stockLabel": "Disponibilidade imediata",
+      "storeName": "Cangaia Jogos",
+      "storeUrl": "https://www.cangaiajogos.com.br/clank-catacombs"
+    },
+    {
+      "id": "ra-precisamente",
+      "currentPricePix": 203.67,
+      "currentPriceCard": 219.0,
+      "stockStatus": "out_of_stock",
+      "stockLabel": "Esgotado no BR",
+      "storeName": "Caixinha Boardgames (Esgotado)",
+      "storeUrl": "https://www.caixinhaboardgames.com.br/produtos/ra-de-reiner-knizia/"
+    },
+    {
+      "id": "lotr-sina-da-sociedade",
+      "currentPricePix": 449.1,
+      "currentPriceCard": 499.0,
+      "stockStatus": "out_of_stock",
+      "stockLabel": "Esgotado (Asmodee/lojas)",
+      "storeName": "Asmodee Brasil (Esgotado)",
+      "storeUrl": "https://www.asmodee.com.br/o-senhor-dos-aneis-sina-da-sociedade-pandemic-system/produto/PAN721"
+    },
+    {
+      "id": "seti-devir",
+      "currentPricePix": 742.14,
+      "currentPriceCard": 798.0,
+      "stockStatus": "out_of_stock",
+      "stockLabel": "Esgotado em lojas",
+      "storeName": "Playeasy (Esgotado)",
+      "storeUrl": "https://www.playeasy.com.br/seti"
+    },
+    {
+      "id": "wingspan-grok",
+      "currentPricePix": 699.9,
+      "currentPriceCard": 699.9,
+      "stockStatus": "out_of_stock",
+      "stockLabel": "Esgotado em lojas",
+      "storeName": "Grok Games (Esgotado)",
+      "storeUrl": "https://loja.grokgames.com.br/wingspan"
+    },
+    {
+      "id": "quacks-cmyk",
+      "currentPricePix": 436.9,
+      "currentPriceCard": 459.9,
+      "stockStatus": "import_only",
+      "stockLabel": "Apenas importado EN (1 un.)",
+      "storeName": "Dalaran Games (EN)",
+      "storeUrl": "https://www.dalaran.com.br/quacks-jogo-de-tabuleiro-cmyk-games"
+    }
+  ],
+  "coupons": [
+    {
+      "store": "Mercado Livre (12.12)",
+      "code": "RESGATAR NO APP",
+      "desc": "25% OFF site todo acima de R$ 219 (teto R$ 70)"
+    },
+    {
+      "store": "Mercado Livre (12.12)",
+      "code": "MAISOFERTAS35",
+      "desc": "35% OFF em selecionados (teto R$ 500)"
+    },
+    {
+      "store": "Mercado Livre (12.12)",
+      "code": "SELECAODEOFERTAS",
+      "desc": "30% OFF em selecionados (teto R$ 500)"
+    },
+    {
+      "store": "Amazon (12.12)",
+      "code": "NATALFELIZ",
+      "desc": "40% OFF em brinquedos selecionados"
+    },
+    {
+      "store": "Amazon Prime (12.12)",
+      "code": "ELO20PRIME",
+      "desc": "20% OFF acima de R$ 120 com cartão Elo (teto R$ 30)"
+    },
+    {
+      "store": "TikTok Shop (12.12)",
+      "code": "CUPOM NO APP",
+      "desc": "Cupons de até R$ 200 na campanha 12.12"
+    }
+  ]
+}

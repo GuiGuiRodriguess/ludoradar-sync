@@ -1,0 +1,45 @@
+{
+  "games": [
+    {
+      "id": "quacks-cmyk",
+      "currentPricePix": 436.9,
+      "currentPriceCard": 459.9,
+      "stockStatus": "import_only",
+      "stockLabel": "Apenas importado EN (1 un.)",
+      "storeName": "Dalaran Games (EN)",
+      "storeUrl": "https://www.dalaran.com.br/quacks-jogo-de-tabuleiro-cmyk-games"
+    }
+  ],
+  "coupons": [
+    {
+      "store": "Mercado Livre (12.12)",
+      "code": "RESGATAR NO APP",
+      "desc": "25% OFF site todo acima de R$ 219 (teto R$ 70)"
+    },
+    {
+      "store": "Mercado Livre (12.12)",
+      "code": "MAISOFERTAS35",
+      "desc": "35% OFF em selecionados (teto R$ 500)"
+    },
+    {
+      "store": "Mercado Livre (12.12)",
+      "code": "SELECAODEOFERTAS",
+      "desc": "30% OFF em selecionados (teto R$ 500)"
+    },
+    {
+      "store": "Amazon (12.12)",
+      "code": "NATALFELIZ",
+      "desc": "40% OFF em brinquedos selecionados"
+    },
+    {
+      "store": "Amazon Prime (12.12)",
+      "code": "ELO20PRIME",
+      "desc": "20% OFF acima de R$ 120 com cartão Elo (teto R$ 30)"
+    },
+    {
+      "store": "TikTok Shop (12.12)",
+      "code": "CUPOM NO APP",
+      "desc": "Cupons de até R$ 200 na campanha 12.12"
+    }
+  ]
+}
