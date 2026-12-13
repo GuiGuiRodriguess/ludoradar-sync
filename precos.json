@@ -1,5 +1,5 @@
 {
-  "updatedAt": "12/12/2026 22:17 (Nuvem)",
+  "updatedAt": "13/12/2026 00:34 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
@@ -30,8 +30,8 @@
     },
     {
       "id": "ra-precisamente",
-      "currentPricePix": 199.9,
-      "currentPriceCard": 199.9,
+      "currentPricePix": 509.0,
+      "currentPriceCard": 509.0,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
       "storeName": "Caixinha Boardgames",
@@ -48,8 +48,8 @@
     },
     {
       "id": "seti-devir",
-      "currentPricePix": 539.0,
-      "currentPriceCard": 539.0,
+      "currentPricePix": 649.0,
+      "currentPriceCard": 649.0,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
       "storeName": "Caixinha Boardgames",
