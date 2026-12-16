@@ -1,5 +1,5 @@
 {
-  "updatedAt": "16/12/2026 13:25 (Nuvem)",
+  "updatedAt": "16/12/2026 15:28 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
@@ -12,26 +12,26 @@
     },
     {
       "id": "heat-pedal-to-the-metal",
-      "currentPricePix": 579.9,
+      "currentPricePix": 539.31,
       "currentPriceCard": 579.9,
-      "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado nas lojas monitoradas",
-      "storeName": "Bravo Jogos (Esgotado)",
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (verificado online)",
+      "storeName": "Bravo Jogos",
       "storeUrl": "https://bravojogos.com.br/jogos-de-tabuleiro-e-cardgames/jogo-heat-pedal-to-the-metal-p"
     },
     {
       "id": "clank-catacombs",
       "currentPricePix": 599.99,
       "currentPriceCard": 599.99,
-      "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado nas lojas monitoradas",
-      "storeName": "Cangaia Jogos (Esgotado)",
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (verificado online)",
+      "storeName": "Cangaia Jogos",
       "storeUrl": "https://www.cangaiajogos.com.br/clank-catacombs"
     },
     {
       "id": "ra-precisamente",
-      "currentPricePix": 199.9,
-      "currentPriceCard": 199.9,
+      "currentPricePix": 509.0,
+      "currentPriceCard": 509.0,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
       "storeName": "Caixinha Boardgames",
@@ -50,10 +50,10 @@
       "id": "seti-devir",
       "currentPricePix": 649.0,
       "currentPriceCard": 649.0,
-      "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado nas lojas monitoradas",
-      "storeName": "Playeasy (Esgotado)",
-      "storeUrl": "https://www.playeasy.com.br/seti"
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (verificado online)",
+      "storeName": "Caixinha Boardgames",
+      "storeUrl": "https://www.caixinhaboardgames.com.br/produtos/seti-busca-por-inteligencia-extraterrestre/"
     },
     {
       "id": "wingspan-grok",
