@@ -1,5 +1,5 @@
 {
-  "updatedAt": "15/12/2026 21:54 (Nuvem)",
+  "updatedAt": "15/12/2026 23:34 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
@@ -12,12 +12,12 @@
     },
     {
       "id": "heat-pedal-to-the-metal",
-      "currentPricePix": 539.31,
+      "currentPricePix": 579.9,
       "currentPriceCard": 579.9,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
-      "storeName": "Bravo Jogos",
-      "storeUrl": "https://bravojogos.com.br/jogos-de-tabuleiro-e-cardgames/jogo-heat-pedal-to-the-metal-p"
+      "storeName": "Playeasy",
+      "storeUrl": "https://www.playeasy.com.br/heat-pedal-to-the-metal"
     },
     {
       "id": "clank-catacombs",
