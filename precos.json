@@ -1,5 +1,5 @@
 {
-  "updatedAt": "17/12/2026 15:27 (Nuvem)",
+  "updatedAt": "17/12/2026 17:25 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
@@ -23,15 +23,15 @@
       "id": "clank-catacombs",
       "currentPricePix": 649.99,
       "currentPriceCard": 649.99,
-      "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado nas lojas monitoradas",
-      "storeName": "Cangaia Jogos (Esgotado)",
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (verificado online)",
+      "storeName": "Cangaia Jogos",
       "storeUrl": "https://www.cangaiajogos.com.br/clank-catacombs"
     },
     {
       "id": "ra-precisamente",
-      "currentPricePix": 409.9,
-      "currentPriceCard": 409.9,
+      "currentPricePix": 199.9,
+      "currentPriceCard": 199.9,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
       "storeName": "Caixinha Boardgames",
@@ -48,12 +48,12 @@
     },
     {
       "id": "seti-devir",
-      "currentPricePix": 649.0,
-      "currentPriceCard": 649.0,
+      "currentPricePix": 798.8,
+      "currentPriceCard": 798.8,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
-      "storeName": "Caixinha Boardgames",
-      "storeUrl": "https://www.caixinhaboardgames.com.br/produtos/seti-busca-por-inteligencia-extraterrestre/"
+      "storeName": "Playeasy",
+      "storeUrl": "https://www.playeasy.com.br/seti"
     },
     {
       "id": "wingspan-grok",
