@@ -1,5 +1,5 @@
 {
-  "updatedAt": "18/12/2026 03:33 (Nuvem)",
+  "updatedAt": "18/12/2026 05:39 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
@@ -30,8 +30,8 @@
     },
     {
       "id": "ra-precisamente",
-      "currentPricePix": 509.0,
-      "currentPriceCard": 509.0,
+      "currentPricePix": 199.9,
+      "currentPriceCard": 199.9,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
       "storeName": "Caixinha Boardgames",
@@ -48,12 +48,12 @@
     },
     {
       "id": "seti-devir",
-      "currentPricePix": 649.0,
-      "currentPriceCard": 649.0,
+      "currentPricePix": 798.8,
+      "currentPriceCard": 798.8,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
-      "storeName": "Caixinha Boardgames",
-      "storeUrl": "https://www.caixinhaboardgames.com.br/produtos/seti-busca-por-inteligencia-extraterrestre/"
+      "storeName": "Playeasy",
+      "storeUrl": "https://www.playeasy.com.br/seti"
     },
     {
       "id": "wingspan-grok",
