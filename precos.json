@@ -1,14 +1,14 @@
 {
-  "updatedAt": "20/12/2026 09:30 (Nuvem)",
+  "updatedAt": "20/12/2026 11:38 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
-      "currentPricePix": 109.89,
-      "currentPriceCard": 109.89,
+      "currentPricePix": 119.0,
+      "currentPriceCard": 119.0,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
-      "storeName": "Fácil Shopping",
-      "storeUrl": "https://www.facilshopping.com.br/produtos/a-tripulacao-missao-no-mar-profundo-devir-g8osy/"
+      "storeName": "Caixinha Boardgames",
+      "storeUrl": "https://www.caixinhaboardgames.com.br/produtos/a-tripulacao-missao-no-mar-profundo/"
     },
     {
       "id": "heat-pedal-to-the-metal",
@@ -23,15 +23,15 @@
       "id": "clank-catacombs",
       "currentPricePix": 649.99,
       "currentPriceCard": 649.99,
-      "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado nas lojas monitoradas",
-      "storeName": "Cangaia Jogos (Esgotado)",
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (verificado online)",
+      "storeName": "Cangaia Jogos",
       "storeUrl": "https://www.cangaiajogos.com.br/clank-catacombs"
     },
     {
       "id": "ra-precisamente",
-      "currentPricePix": 199.9,
-      "currentPriceCard": 199.9,
+      "currentPricePix": 409.9,
+      "currentPriceCard": 409.9,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
       "storeName": "Caixinha Boardgames",
@@ -50,9 +50,9 @@
       "id": "seti-devir",
       "currentPricePix": 798.8,
       "currentPriceCard": 798.8,
-      "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado nas lojas monitoradas",
-      "storeName": "Playeasy (Esgotado)",
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (verificado online)",
+      "storeName": "Playeasy",
       "storeUrl": "https://www.playeasy.com.br/seti"
     },
     {
