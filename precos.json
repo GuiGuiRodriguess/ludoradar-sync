@@ -1,5 +1,5 @@
 {
-  "updatedAt": "20/12/2026 07:23 (Nuvem)",
+  "updatedAt": "20/12/2026 09:30 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
@@ -23,9 +23,9 @@
       "id": "clank-catacombs",
       "currentPricePix": 649.99,
       "currentPriceCard": 649.99,
-      "stockStatus": "in_stock",
-      "stockLabel": "Em estoque (verificado online)",
-      "storeName": "Cangaia Jogos",
+      "stockStatus": "out_of_stock",
+      "stockLabel": "Esgotado nas lojas monitoradas",
+      "storeName": "Cangaia Jogos (Esgotado)",
       "storeUrl": "https://www.cangaiajogos.com.br/clank-catacombs"
     },
     {
@@ -50,9 +50,9 @@
       "id": "seti-devir",
       "currentPricePix": 798.8,
       "currentPriceCard": 798.8,
-      "stockStatus": "in_stock",
-      "stockLabel": "Em estoque (verificado online)",
-      "storeName": "Playeasy",
+      "stockStatus": "out_of_stock",
+      "stockLabel": "Esgotado nas lojas monitoradas",
+      "storeName": "Playeasy (Esgotado)",
       "storeUrl": "https://www.playeasy.com.br/seti"
     },
     {
