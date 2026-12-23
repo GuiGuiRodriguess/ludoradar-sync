@@ -1,14 +1,14 @@
 {
-  "updatedAt": "23/12/2026 17:28 (Nuvem)",
+  "updatedAt": "23/12/2026 19:28 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
-      "currentPricePix": 119.0,
-      "currentPriceCard": 119.0,
+      "currentPricePix": 118.89,
+      "currentPriceCard": 118.89,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
-      "storeName": "Caixinha Boardgames",
-      "storeUrl": "https://www.caixinhaboardgames.com.br/produtos/a-tripulacao-missao-no-mar-profundo/"
+      "storeName": "Fácil Shopping",
+      "storeUrl": "https://www.facilshopping.com.br/produtos/a-tripulacao-missao-no-mar-profundo-devir-g8osy/"
     },
     {
       "id": "heat-pedal-to-the-metal",
@@ -30,8 +30,8 @@
     },
     {
       "id": "ra-precisamente",
-      "currentPricePix": 199.9,
-      "currentPriceCard": 199.9,
+      "currentPricePix": 409.9,
+      "currentPriceCard": 409.9,
       "stockStatus": "in_stock",
       "stockLabel": "Em estoque (verificado online)",
       "storeName": "Caixinha Boardgames",
