@@ -1,5 +1,5 @@
 {
-  "updatedAt": "24/12/2026 03:44 (Nuvem)",
+  "updatedAt": "24/12/2026 05:46 (Nuvem)",
   "games": [
     {
       "id": "a-tripulacao-mar-profundo",
@@ -50,9 +50,9 @@
       "id": "seti-devir",
       "currentPricePix": 798.8,
       "currentPriceCard": 798.8,
-      "stockStatus": "out_of_stock",
-      "stockLabel": "Esgotado nas lojas monitoradas",
-      "storeName": "Playeasy (Esgotado)",
+      "stockStatus": "in_stock",
+      "stockLabel": "Em estoque (verificado online)",
+      "storeName": "Playeasy",
       "storeUrl": "https://www.playeasy.com.br/seti"
     },
     {
